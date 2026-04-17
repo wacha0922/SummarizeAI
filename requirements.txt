@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+transformers
+torch
+spacy
+nltk
+python-multipart
+python-docx
+PyMuPDF
+textstat
+rouge-score
+pydantic
+networkx
+scikit-learn
+numpy
+scipy
